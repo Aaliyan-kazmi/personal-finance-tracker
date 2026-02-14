@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+.RXCross {
+  color: rgb(255, 255, 255);
+  margin-top: -16px;
+  display: none;
+  justify-content: end;
+  margin-bottom: 5px;
+}
+
+.ResSideBar {
+  display: none;
+  font-size: 20px;
+}
+
+@media (max-width: 992px) {
+  .Recently_area {
+    /* background-color: red; */
+    flex-direction: column-reverse;
+  }
+  .Recently {
+    width: 100% !important;
+  }
+}
+@media (max-width: 800px) {
+  .Dashboard {
+    margin-left: 10px !important;
+    width: calc(100% - 10px) !important;
+    padding: 0px !important;
+    /* background-color: red; */
+  }
+  .SidebarResActive {
+    /* background-color: rgb(160, 96, 24) !important; */
+    width: 240px !important;
+    left: -250px !important;
+    transition: left 0.4s ease-in-out;
+  }
+  .SidebarResActive_show {
+    left: 0px !important;
+  }
+
+  .RXCross {
+    display: flex !important;
+  }
+  .SidebarResActive .userLogo {
+    width: 70px !important;
+  }
+
+  .sideBarIcons button {
+    display: none;
+  }
+
+  .sideBarIcons .ResSideBar {
+    display: block;
+  }
+  .SidebarResActive .listUnoder .icons {
+    display: block;
+  }
+}
+
+@media (max-width: 676px) {
+  .TotalArea {
+    flex-direction: column !important;
+  }
+  .TotalAreaBalance {
+    width: 100% !important;
+    justify-content: center;
+  }
+  .deshboard_Heading p {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .deshboard_Heading h3 {
+    font-size: 1.1rem;
+  }
+  .AddBtnMoney {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+  }
+  .apexcharts-legend {
+    display: flex !important;
+    gap: 1px !important;
+    padding: 0 !important;
+  }
+  .apexcharts-legend-marker {
+    margin-right: 3px !important;
+  }
+
+  .Recently .Recently-Transition {
+    font-size: 16px;
+    margin-top: 12px;
+  }
+
+  .SeeAllBtnres {
+    display: none;
+  }
+
+  .logoImageExpenses {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .expensesData h1 {
+    font-size: 15px;
+  }
+  .expensesData p {
+    font-size: 12px;
+  }
+
+  .amuontExpense {
+    font-size: 13px;
+  }
+  .AnalyticsDashboard {
+    padding: 3px !important;
+  }
+  .ResSideBar {
+    font-size: 16px !important;
+  }
+  .ResSetTable {
+    gap: 12px;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 450px) {
+  .AddBtnMoney .FiPlusCircle {
+    display: none;
+  }
+}

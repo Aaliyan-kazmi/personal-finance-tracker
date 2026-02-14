@@ -1,0 +1,367 @@
+.OverLay {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  z-index: 500;
+  background-color: #00000098;
+}
+
+.OverLayPopup {
+  padding: 10px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.AddM0neyArea {
+  width: 450px;
+  /* height: 450px; */
+  background-color: whitesmoke;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.Income-Source-field {
+  /* background-color: rgb(48, 48, 48); */
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.Income-Source-field input {
+  width: 100%;
+  padding: 7px;
+  padding-left: 10px;
+  outline: none;
+  border: 1px solid #ced4da;
+  border-radius: 2px;
+  color: #212529;
+}
+
+.Income-Source-field input:focus {
+  border: 1px solid blue;
+}
+
+.Income-Source-field label {
+  color: #212529;
+  font-weight: 500;
+}
+.Two-btn {
+  /* background-color: red; */
+  display: flex;
+  gap: 10px;
+}
+
+.Two-btn button {
+  padding: 3px 10px;
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  background-color: #e2e5ed;
+  color: #212529;
+  font-weight: 500;
+}
+
+.Two-btn button.btnExpense {
+  background-color: red;
+  color: #fff;
+}
+
+.Two-btn button.btnIncome {
+  background-color: #198754;
+  color: #fff;
+}
+
+.addmonerBtn:disabled {
+  background-color: black; /* Gray background */
+  color: #fff; /* Darker text */
+  cursor: not-allowed;
+}
+
+.setEmojy {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 500;
+}
+.setEmojy aside {
+  height: 370px !important;
+  width: 320;
+  width: 339px;
+  /* background: red; */
+}
+
+.Dashboard-Inner {
+  position: relative;
+}
+
+.Sidebar {
+  position: fixed;
+  width: 240px;
+  padding: 10px;
+  background-color: #405189;
+  height: 100vh;
+  top: 0px;
+  left: 0px;
+  color: #abb9e8;
+  overflow: auto;
+  /* display: none; */
+  z-index: 300;
+}
+
+.Sidebaractive {
+  width: 60px !important;
+}
+.Sidebaractive .listUnoder {
+  justify-content: center;
+  padding: 0px;
+  margin-top: 25px;
+}
+
+.Dashboard {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  padding: 5px;
+}
+.DashboardSetting {
+  margin-left: 55px;
+  width: calc(100% - 55px);
+}
+
+/* .Dashboard-Inner {
+  background-color: #198754;
+  padding: 10px;
+  margin-top: 10px;
+} */
+
+.userprofile {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.userLogo {
+  width: 80px;
+  background-color: #ced4da;
+  border-radius: 100px;
+}
+.UserActiveSide {
+  width: 37px !important;
+}
+
+.userLogo img {
+  border-radius: 100px;
+  width: 100%;
+  height: auto;
+}
+
+.listUnoder {
+  padding: 10px;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin-top: 5px;
+  /* color: #fff; */
+  cursor: pointer;
+}
+.listUnoder:hover {
+  color: #fff;
+}
+
+.listActive {
+  color: #fff;
+}
+
+.AddBtnMoney {
+  background-color: #daf4f0;
+  padding: 8px;
+  border-radius: 3px;
+  font-size: 16px;
+  cursor: pointer;
+  color: #0ab39c;
+  font-weight: 500;
+  letter-spacing: 0.6s;
+  cursor: pointer;
+}
+.AddBtnMoney:hover {
+  background-color: #0ab39c;
+  color: #fff;
+}
+.AddBtnMoney button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.customer_impression_charts {
+  margin: 10px 0px;
+  /* height: 50vh; */
+  padding: 10px;
+  border: 1px solid #ccc  ;
+  border-radius: 3px;
+}
+
+.apexcharts-toolbar {
+  display: none !important;
+}
+
+.Report_Expense {
+  width: 100%;
+  background-color: #fff;
+  padding: 5px;
+  /* height: 50vh; */
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  margin-top: 10px;
+  max-height: 650px;
+  overflow: auto;
+}
+
+.All_Expenses {
+  margin-top: 10px;
+  /* background-color: red; */
+  background-color: #fff;
+}
+
+.expenseArea {
+  padding: 10px 20px 10px 10px;
+
+  /* padding: 10px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.expenseArea:hover {
+  background-color: #dadada;
+}
+.logoImageExpenses {
+  width: 48px;
+  background-color: #ced4da;
+  padding: 6px;
+  height: 48px;
+  border-radius: 100px;
+}
+
+.logoImageExpenses img {
+  width: 100%;
+  height: 100%;
+}
+
+.amuontExpense {
+  background-color: #f8d7da;
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: red;
+  font-weight: 500;
+}
+.SeeAllBtn {
+  background-color: #f8d7da;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-weight: 500;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+  color: #333333;
+}
+
+.amuontIncome {
+  color: green !important;
+}
+
+.logoImageExpenses {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* .amuontExpense p {
+  font-size: 310px !important;
+} */
+
+.AnalyticsDashboard {
+  width: 100%;
+  /* background-color: #405189; */
+  padding: 10px;
+}
+.TotalArea {
+  display: flex;
+  gap: 10px;
+}
+
+.TotalAreaBalance {
+  width: 33%;
+  padding: 20px 10px;
+  background-color: #fff;
+  border-radius: 3px;
+  display: flex;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.TotalAreaBalance {
+  font-size: 14px;
+}
+
+.Wallet_image {
+  width: 45px;
+  height: 45px;
+  border-radius: 100px;
+  background-color: #7c52f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.Recently_area {
+  /* background-color: violet; */
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.Recently {
+  width: 50%;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  /* background-color: #abb9e8; */
+  padding: 12px;
+  border-radius: 3px;
+}
+
+.Recently-data {
+  max-height: 430px;
+  overflow: auto;
+  margin-top: 5px;
+}
+
+#chart {
+  /* background-color: #212529; */
+  width: 100%;
+}
+
+.apexcharts-legend {
+  margin-top: 1px;
+}
+
+.apexcharts-legend {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap; /* VERY IMPORTANT */
+  justify-content: center;
+  gap: 12px;
+}
+
+.apexcharts-legend-text {
+  padding-left: 6px;
+}
+.NavbarTop {
+  color: #495057;
+  padding: 15px 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
